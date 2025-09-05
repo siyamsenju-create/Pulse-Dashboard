@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pulse Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    📊 Pulse Dashboard
+  </header>
+
+  <section class="dashboard">
+    <!-- Stat Cards -->
+    <div class="card stat-card">
+      <div class="stat-title">Total Sales</div>
+      <div class="stat-value">$45,200</div>
+    </div>
+    <div class="card stat-card">
+      <div class="stat-title">Active Users</div>
+      <div class="stat-value">12,340</div>
+    </div>
+    <div class="card stat-card">
+      <div class="stat-title">Conversion Rate</div>
+      <div class="stat-value">4.5%</div>
+    </div>
+    <div class="card stat-card">
+      <div class="stat-title">New Signups</div>
+      <div class="stat-value">1,245</div>
+    </div>
+
+    <!-- Charts -->
+    <div class="card grid-2">
+      <h3>Revenue Growth</h3>
+      <canvas id="lineChart"></canvas>
+    </div>
+
+    <div class="card grid-2">
+      <h3>User Distribution</h3>
+      <canvas id="doughnutChart"></canvas>
+    </div>
+  </section>
+
+   <script src="script.js"></script>
+</body>
+</html>

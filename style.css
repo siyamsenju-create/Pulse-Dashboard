@@ -1,0 +1,76 @@
+:root {
+  --bg: #0e0f16;
+  --surface: #1a1c29;
+  --card: #23263a;
+  --text: #e4e6f1;
+  --muted: #a1a5b8;
+  --accent: #4ade80; /* green */
+  --accent2: #60a5fa; /* blue */
+  --accent3: #f472b6; /* pink */
+  --radius: 14px;
+}
+
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+header {
+  padding: 1rem 2rem;
+  background: var(--surface);
+  font-size: 1.3rem;
+  font-weight: bold;
+  border-bottom: 1px solid #2e3144;
+}
+
+.dashboard {
+  padding: 2rem;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+  background: var(--card);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: 0 0 10px rgba(0,0,0,.3);
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.stat-title {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+.grid-2 {
+  grid-column: span 2;
+}
+
+canvas {
+  width: 100% !important;
+  height: 300px !important;
+}
+
+@media (max-width: 768px) {
+  .grid-2 {
+    grid-column: span 1;
+  }
+}
